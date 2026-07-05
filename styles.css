@@ -1,0 +1,87 @@
+/*
+  🧠 Project 3 — Responsive Pricing Cards
+*/
+
+/* STEP 1 — Base styling + readable page layout */
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.subtitle {
+  color: #666;
+}
+
+/* STEP 2 — Make the pricing container a flex row */
+
+.pricing {
+  display: flex;
+  gap: 20px;
+}
+
+/* STEP 3 — Turn on wrapping */
+
+.pricing {
+  flex-wrap: wrap;
+}
+
+/* STEP 4 — Make cards share space nicely */
+
+.plan {
+  flex: 1;
+  min-width: 260px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+/* STEP 5 — Alignments inside cards */
+
+.plan {
+  display: flex;
+  flex-direction: column;
+}
+
+.plan__name {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.plan__price {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.plan__list {
+  flex-grow: 1;
+}
+
+.plan__btn {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  background-color: #4f46e5;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.plan--featured {
+  border: 2px solid #4f46e5;
+}
